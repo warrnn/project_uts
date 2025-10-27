@@ -1612,12 +1612,9 @@ function main() {
         LIBS.rotateX(charmanderPokeball.MOVE_MATRIX, 0.03);
         // LIBS.rotateY(charmanderPokeball.MOVE_MATRIX, 0.03);
         LIBS.rotateZ(charmanderPokeball.MOVE_MATRIX, 0.03);
-
         // CHARMANDER ANIMATION END
-       
 
         // CHARMELEON ANIMATION
-
         //Rotate
         // charmeleon sway tangan kanan
         const charmeleon_sway = ((time / 200) % (Math.PI * 2));
@@ -1717,7 +1714,6 @@ function main() {
 
         //GreatBall
         LIBS.translateY(charmeleonGreatBall.MOVE_MATRIX, charmeleonJumpAmount *0.01);
-        
         // CHARMELEON ANIMATION END
 
         // CHARIZARD ANIMATION
