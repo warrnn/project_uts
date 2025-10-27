@@ -1812,4 +1812,4 @@ function main() {
 
 window.addEventListener('load', main);
 
-setTimeout(() => window.location.reload(), 20000);
+// setTimeout(() => window.location.reload(), 20000);
